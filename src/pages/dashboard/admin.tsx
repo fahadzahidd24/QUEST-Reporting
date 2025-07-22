@@ -168,7 +168,7 @@ const Admin = () => {
         </h1>
         <Button
           variant="outline"
-          className="bg-[#f7a11f] text-white hover:bg-[#f7a11f]/80"
+          className="bg-[#fcce56] text-white hover:bg-[#fcce56]/80"
           onClick={() => fileInputRef.current?.click()}
           disabled={uploading}
         >
@@ -283,7 +283,7 @@ const Admin = () => {
               <Button
                 disabled={loading}
                 type="submit"
-                className="w-full bg-[#3771c1] text-white"
+                className="w-full bg-[#3f8e9c] text-white"
               >
                 {loading ? (
                   <Loader2 className="mr-2 h-4 w-4 animate-spin" />

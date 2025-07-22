@@ -79,7 +79,7 @@ const Login = () => {
   };
 
   return (
-    <div className="flex items-center justify-center min-h-screen bg-[#3771c1] p-4">
+    <div className="flex items-center justify-center min-h-screen bg-[#3f8e9c] p-4">
       <Card className="rounded-2xl border border-[#e5e7eb] bg-[#e6e6e6] text-black shadow-md shadow-[#555] w-full max-w-md p-6">
         <CardHeader className="flex flex-col items-center">
           <img
@@ -128,7 +128,7 @@ const Login = () => {
               {errors.password && <p className="text-red-500 text-sm">{errors.password}</p>}
             </div>
             <Button
-              className="w-full py-5 bg-[#3771c1] text-white font-bold rounded-lg hover:bg-[#f7a11fec] transition-all cursor-pointer"
+              className="w-full py-5 bg-[#3f8e9c] text-white font-bold rounded-lg hover:bg-[#fcce56] transition-all cursor-pointer"
               onClick={handleLogin}
               disabled={loading} 
             >

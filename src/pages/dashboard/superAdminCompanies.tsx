@@ -81,7 +81,7 @@ const SuperAdminCompanies = () => {
           Hi <span className="text-black">{user?.fullName}</span> 👋🏻,
         </h1>
         <p className="text-lg text-gray-600">
-          {user?.role.charAt(0).toUpperCase() + user?.role.slice(1)} at LEAP
+          {user?.role.charAt(0).toUpperCase() + user?.role.slice(1)} at QUEST
         </p>
       </div>
 

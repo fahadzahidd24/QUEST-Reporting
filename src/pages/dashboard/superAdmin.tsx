@@ -104,7 +104,7 @@ const SuperAdmin = () => {
         </h1>
         <p className="text-lg text-gray-600">
           {user?.role.charAt(0).toUpperCase() + user?.role.slice(1)} at{" "}
-          LEAP
+          QU
         </p>
       </div>
 
@@ -182,7 +182,7 @@ const SuperAdmin = () => {
                 )}
               </div>
 
-              <Button disabled={loading} type="submit" className="w-full bg-[#3771c1] text-white">
+              <Button disabled={loading} type="submit" className="w-full bg-[#3f8e9c] text-white">
                 {loading? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : "Submit"}
               </Button>
             </form>
