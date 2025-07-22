@@ -1,0 +1,22 @@
+node_modules
+.DS_Store
+.env
+dist
+coverage
+build
+.vscode
+.idea
+*.log
+*.tmp
+*.bak
+*.swp
+*.cache
+*.pid
+*.orig
+*.sublime-workspace
+*.sublime-project
+*.vscode-test
+*.eslintcache
+*.tsbuildinfo
+
+# Ignore specific IDE configurations

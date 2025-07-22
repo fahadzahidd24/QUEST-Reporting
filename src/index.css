@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+:root {
+    --radius: 0.625rem;
+    --background: red;
+    --foreground: oklch(0.145 0 0);
+}
+
