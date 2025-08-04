@@ -29,13 +29,13 @@ const columns: ColumnDef<User>[] = [
       <span className="text-gray-600">{row.original.email}</span>
     ),
   },
-   {
-    accessorKey: "utcCode",
-    header: "UTC Code",
-    cell: ({ row }) => (
-      <span className="text-gray-600">{row.original.utcCode}</span>
-    ),
-  },
+  //  {
+  //   accessorKey: "utcCode",
+  //   header: "UTC Code",
+  //   cell: ({ row }) => (
+  //     <span className="text-gray-600">{row.original.utcCode}</span>
+  //   ),
+  // },
   {
     accessorKey: "role",
     header: "Role",
@@ -175,7 +175,7 @@ const DirectorView = () => {
               {/* dashboard analytics card  */}
               <h2 className="text-2xl font-bold text-gray-900 mt-6">Annual Analytics to Date</h2>
       <div className="grid grid-cols-4 gap-4 mt-4">
-        <div className="bg-[#3f8e9c] rounded-lg shadow-md p-6">
+        {/* <div className="bg-[#3f8e9c] rounded-lg shadow-md p-6">
           <h2 className="text-lg font-bold text-white mb-2">Sales (RM) Total</h2>
           {loading ? (
             <div className="flex items-center justify-start">
@@ -184,7 +184,7 @@ const DirectorView = () => {
           ) : (
             <p className="text-2xl font-bold text-white ">RM {annualPAS?.totalPremiumYearly || 0}</p>
           )}
-        </div>
+        </div> */}
         <div className="bg-[#3f8e9c] rounded-lg shadow-md p-6">
           <h2 className="text-lg font-bold text-white mb-2"># of Prospecting</h2>
           {loading ? (
@@ -216,13 +216,13 @@ const DirectorView = () => {
           )}
         </div>
         <div className="bg-[#3f8e9c] rounded-lg shadow-md p-6">
-          <h2 className="text-lg font-bold text-white mb-2"># of Sales Cases Total</h2>
+          <h2 className="text-lg font-bold text-white mb-2"># of Contracts</h2>
           {loading ? (
             <div className="flex items-center justify-start">
             <div className="w-8 h-8 border-4 border-white border-t-transparent rounded-full animate-spin"></div>
           </div>
           ) : (
-            <p className="text-2xl font-bold text-white ">{annualPAS?.s_yearly || 0}</p>
+            <p className="text-2xl font-bold text-white ">{annualPAS?.c_yearly || 0}</p>
           )}
         </div>
       </div>

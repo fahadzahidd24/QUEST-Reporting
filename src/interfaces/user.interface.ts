@@ -7,6 +7,6 @@ export interface User {
   role: string;
   companyName: string;
   profilePic: string;
-  utcCode: string;
+  // utcCode: string;
 }
 

@@ -25,14 +25,14 @@ const Admin = () => {
     email: "",
     password: "",
     role: "",
-    utcCode: ""
+    // utcCode: ""
   });
   const [errors, setErrors] = useState({
     fullName: "",
     email: "",
     password: "",
     role: "",
-    utcCode: ""
+    // utcCode: ""
   });
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -46,7 +46,7 @@ const Admin = () => {
       email: "",
       password: "",
       role: "",
-      utcCode: ""
+      // utcCode: ""
     };
     let valid = true;
 
@@ -92,7 +92,7 @@ const Admin = () => {
         email: "",
         password: "",
         role: "",
-        utcCode: ""
+        // utcCode: ""
       });
     } catch (error) {
       console.error("Error registering company admin:", error);
@@ -266,7 +266,7 @@ const Admin = () => {
                 )}
               </div>
 
-              <div className="flex flex-col gap-2">
+              {/* <div className="flex flex-col gap-2">
                 <Label htmlFor="password">UTC Code</Label>
                 <Input
                   id="utcCode"
@@ -278,7 +278,7 @@ const Admin = () => {
                 {errors.utcCode && (
                   <p className="text-red-500 text-sm mt-1">{errors.utcCode}</p>
                 )}
-              </div>
+              </div> */}
 
               <Button
                 disabled={loading}
