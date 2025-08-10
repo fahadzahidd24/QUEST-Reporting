@@ -27,6 +27,7 @@ table{
 	table-layout: fixed;
 	border-collapse: collapse;
 	font-family: Arial, Helvetica, sans-serif;
+	border: 1px solid #000;
 }
 
 .report-table tr > td, .report-table-weekly tr > td {
