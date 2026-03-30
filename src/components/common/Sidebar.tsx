@@ -31,6 +31,12 @@ const Sidebar = () => {
             <Button onClick={()=> navigate(`/dashboard/${user?.role}`)} className="block py-2 px-4 rounded-md bg-[#fcce56] w-full cursor-pointer hover:bg-[#fcce56]/80">Dashboard</Button>
             {user?.role === "super-admin" && <Button onClick={()=> navigate(`/dashboard/${user?.role}/companies`)} className="block py-2 px-4 rounded-md bg-[#fcce56] w-full cursor-pointer hover:bg-[#fcce56]/80">Companies</Button>}
             {user?.role === "admin" && <Button onClick={()=> navigate(`/dashboard/${user?.role}/company-members`)} className="block py-2 px-4 rounded-md bg-[#fcce56] w-full cursor-pointer hover:bg-[#fcce56]/80">Members</Button>}
+            {["chief", "executive", "director"].includes(user?.role || "") && (
+              <>
+                <Button onClick={() => navigate("/dashboard/tracking")} className="block py-2 px-4 rounded-md bg-[#fcce56] w-full cursor-pointer hover:bg-[#fcce56]/80">App-Open Tracking</Button>
+                <Button onClick={() => navigate("/dashboard/sales-tracking")} className="block py-2 px-4 rounded-md bg-[#fcce56] w-full cursor-pointer hover:bg-[#fcce56]/80">Sales Tracking</Button>
+              </>
+            )}
           </nav>
         </div>
         <DropdownMenu>

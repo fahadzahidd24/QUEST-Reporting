@@ -8,6 +8,8 @@ import { useEffect, useState } from "react";
 import { months, years } from "@/utils/dateOptions"; // Import months & years
 import axios from "axios";
 import { toast } from "sonner";
+import { annualPremiumField, reportingApi } from "@/constants/reportingApi";
+import { formatNumber } from "@/utils/formatNumber";
 
 const AgentView = () => {
   const user = useSelector(
@@ -36,7 +38,7 @@ const AgentView = () => {
     try {
       setLoading(true);
       const responseAnnualPAS = await axios.post(
-              `${import.meta.env.VITE_SERVER_URL}/get-annual-YTD-for-agent`,
+              `${import.meta.env.VITE_SERVER_URL}${reportingApi.annualYtdAgent}`,
               {
                 userId: id? id: user?._id,
               },{
@@ -86,17 +88,17 @@ const AgentView = () => {
       <h2 className="text-2xl font-bold text-gray-900 mt-6">Annual Analytics to Date</h2>
 
       {/* dashboard analytics card  */}
-      <div className="grid grid-cols-4 gap-4 mt-4">
-        {/* <div className="bg-[#3f8e9c] rounded-lg shadow-md p-6">
+      <div className="grid grid-cols-1 gap-4 mt-4 md:grid-cols-2 xl:grid-cols-5">
+        <div className="bg-[#3f8e9c] rounded-lg shadow-md p-6">
           <h2 className="text-lg font-bold text-white mb-2">Sales (RM) Total</h2>
           {loading ? (
             <div className="flex items-center justify-start">
             <div className="w-8 h-8 border-4 border-white border-t-transparent rounded-full animate-spin"></div>
           </div>
           ) : (
-            <p className="text-2xl font-bold text-white ">RM {annualPAS?.totalPremiumYearly || 0}</p>
+            <p className="text-2xl font-bold text-white ">RM {formatNumber(annualPAS?.[annualPremiumField])}</p>
           )}
-        </div> */}
+        </div>
         <div className="bg-[#3f8e9c] rounded-lg shadow-md p-6">
           <h2 className="text-lg font-bold text-white mb-2"># of Prospecting</h2>
           {loading ? (
@@ -104,7 +106,7 @@ const AgentView = () => {
             <div className="w-8 h-8 border-4 border-white border-t-transparent rounded-full animate-spin"></div>
           </div>
           ) : (
-            <p className="text-2xl font-bold text-white ">{annualPAS?.p_yearly || 0}</p>
+            <p className="text-2xl font-bold text-white ">{formatNumber(annualPAS?.p_yearly)}</p>
           )}
         </div>
         <div className="bg-[#3f8e9c] rounded-lg shadow-md p-6">
@@ -114,7 +116,7 @@ const AgentView = () => {
             <div className="w-8 h-8 border-4 border-white border-t-transparent rounded-full animate-spin"></div>
           </div>
           ) : (
-            <p className="text-2xl font-bold text-white ">{annualPAS?.a_yearly || 0}</p>
+            <p className="text-2xl font-bold text-white ">{formatNumber(annualPAS?.a_yearly)}</p>
           )}
         </div>
         <div className="bg-[#3f8e9c] rounded-lg shadow-md p-6">
@@ -124,7 +126,7 @@ const AgentView = () => {
             <div className="w-8 h-8 border-4 border-white border-t-transparent rounded-full animate-spin"></div>
           </div>
           ) : (
-            <p className="text-2xl font-bold text-white ">{annualPAS?.pr_yearly || 0}</p>
+            <p className="text-2xl font-bold text-white ">{formatNumber(annualPAS?.pr_yearly)}</p>
           )}
         </div>
         <div className="bg-[#3f8e9c] rounded-lg shadow-md p-6">
@@ -134,7 +136,7 @@ const AgentView = () => {
             <div className="w-8 h-8 border-4 border-white border-t-transparent rounded-full animate-spin"></div>
           </div>
           ) : (
-            <p className="text-2xl font-bold text-white ">{annualPAS?.c_yearly || 0}</p>
+            <p className="text-2xl font-bold text-white ">{formatNumber(annualPAS?.c_yearly)}</p>
           )}
         </div>
       </div>

@@ -104,7 +104,7 @@ const SuperAdmin = () => {
         </h1>
         <p className="text-lg text-gray-600">
           {user?.role.charAt(0).toUpperCase() + user?.role.slice(1)} at{" "}
-          QU
+          QUEST
         </p>
       </div>
 

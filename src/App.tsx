@@ -14,11 +14,14 @@ import { User } from "./interfaces/user.interface";
 import ManagerView from "./pages/dashboard/managerView";
 import AgentView from "./pages/dashboard/agentView";
 import Report from "./pages/dashboard/report";
+import BulkReport from "./pages/dashboard/bulkReport";
 import SuperAdmin from "./pages/dashboard/superAdmin";
 import SuperAdminCompanies from "./pages/dashboard/superAdminCompanies";
 import Admin from "./pages/dashboard/admin";
 import CompanyMembers from "./pages/dashboard/companyMembers";
 import ChiefView from "./pages/dashboard/chiefView";
+import Tracking from "./pages/dashboard/tracking";
+import SalesTracking from "./pages/dashboard/salesTracking";
 
 function App() {
   const dispatch = useDispatch();
@@ -49,6 +52,7 @@ function App() {
             <Route path="/" element={<Navigate to={`/dashboard/${user?.role}`} replace />} />
             <Route path="/report/:name/:monthvalue/:monthlabel/:yearvalue/:agentId/:managerId" element={<Report />} />
             <Route path="/report/:name/:monthvalue/:monthlabel/:yearvalue/:agentId" element={<Report />} />
+            <Route path="/bulk-report" element={<BulkReport />} />
 
             {/* Dashboard as Parent Route */}
             <Route path="/dashboard" element={<DashboardLayout />}>
@@ -66,6 +70,8 @@ function App() {
               <Route path="super-admin/companies" element={<SuperAdminCompanies />} />
               <Route path="admin" element={<Admin />} />
               <Route path="admin/company-members" element={<CompanyMembers />} />
+              <Route path="tracking" element={<Tracking />} />
+              <Route path="sales-tracking" element={<SalesTracking />} />
             </Route>
           </Route>
 
